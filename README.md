@@ -77,6 +77,25 @@ The project includes exhaustive unit and integration tests.
   npm test
   ```
 
+## 🤖 Cursor AI Prompts Used
+
+This project was developed through an iterative process with Cursor AI using the following strategic prompts:
+
+1. **The Architect's Blueprint**: 
+   > "Generate a professional development plan for a Task Management SaaS Microservice MVP. Use Clean Architecture, Node.js, Express, Prisma with SQLite, and Zod. Ensure the plan includes project scaffolding, data modeling, and a full testing suite (Jest/Supertest)."
+
+2. **The Foundation**: 
+   > "Following the plan in `plan/plan.md`, initialize the project (Step 0) and set up the Prisma schema with the Task model (Step 1). Use strict TypeScript configurations and set up the Clean Architecture folder structure."
+
+3. **Core Logic & Infrastructure**: 
+   > "Implement the Domain and Infrastructure layers (Steps 2 & 3). Define the Task entity, TaskStatus enum, and ITaskRepository interface. Then, create the PrismaTaskRepository implementation. Remember: No 'any' types and point dependencies inward."
+
+4. **API & Validation Completion**: 
+   > "Complete the Application and Presentation layers (Steps 4 & 5). Create all use cases, Zod validation schemas, and Express controllers. Implement a global error handler for consistent JSON responses."
+
+5. **Final Polish & Testing**: 
+   > "Implement all unit and integration tests as defined in Step 6. Ensure 100% coverage of use cases and a full API lifecycle test. Finally, generate a professional README.md."
+
 ## 📚 API Reference
 
 ### Tasks

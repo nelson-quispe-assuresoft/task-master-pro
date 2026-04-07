@@ -38,6 +38,3 @@ logs
 # OS related files
 .DS_Store
 Thumbs.db
-
-# Project specific
-/plan/
