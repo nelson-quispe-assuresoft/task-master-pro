@@ -1,0 +1,6 @@
+- Use Clean Architecture — keep layers decoupled
+- Strong typing: no any, enable all strict TypeScript options
+- Professional documentation: JSDoc on all public functions and classes
+- Naming conventions: camelCase (variables/functions), PascalCase (types/classes/interfaces), kebab-case (file names)
+- Error handling: always use custom error classes, never throw raw strings
+- All API responses follow a consistent JSON structure
