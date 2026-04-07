@@ -1,0 +1,6 @@
+{
+  "watch": ["src"],
+  "ext": "ts",
+  "ignore": ["*.db", "*.db-journal", "*.db-wal", "*.db-shm"],
+  "exec": "ts-node src/index.ts"
+}
